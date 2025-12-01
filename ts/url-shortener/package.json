@@ -11,7 +11,7 @@
   "devDependencies": {
     "@types/node": "^20.5.7",
     "typescript": "^5.2.2",
-    "vitest": "^2.1.4"
+    "vitest": "^4.0.14"
   },
   "dependencies": {
     "encore.dev": "^1.43.12"
